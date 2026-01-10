@@ -20,7 +20,7 @@ class SignFilter : PluginFilter{
 
     override fun filter(request: HttpRequest?, response: HttpResponse?, chain: PluginFilterChain?) {
 
-        log.info("执行过滤器: {}", SignFilter::class.java.name)
+        log.info("执行过滤器: {}", SignFilter::class.simpleName)
         log.info("过滤器名称: {}", this.name())
         log.info("处理请求: {} - {}", request?.path, request?.method)
 
